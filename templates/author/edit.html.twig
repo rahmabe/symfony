@@ -1,0 +1,15 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Modifier un auteur{% endblock %}
+
+{% block body %}
+<div class="container mt-5">
+    <h1>Modifier un auteur</h1>
+    
+    {{ form_start(form) }}
+        {{ form_row(form.username) }}
+        {{ form_row(form.email) }}
+        <button type="submit" class="btn btn-success">Modifier</button>
+    {{ form_end(form) }}
+</div>
+{% endblock %}
